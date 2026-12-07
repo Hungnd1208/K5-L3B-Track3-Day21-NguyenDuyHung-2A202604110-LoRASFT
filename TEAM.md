@@ -1,27 +1,15 @@
 # LAB 21 · Nhóm
 
-Tên nhóm: [điền] · Lớp: [L3A / L3B] · Repo: [điền tên repo theo SUBMISSION.md]
+Bài cá nhân · Lớp L3B
+
+Repo: `K5-L3B-Track3-Day21-NguyenDuyHung-2A202604110-LoRASFT`
 
 | STT | Họ và tên | MSSV | Vai trò | Đã nộp link LMS |
 |---|---|---|---|---|
-| 1 | [điền] (trưởng nhóm) | [điền] | [điền] | [có / chưa] |
-| 2 | [điền] | [điền] | [điền] | [có / chưa] |
-| 3 | [điền] | [điền] | [điền] | [có / chưa] |
+| 1 | Nguyen Duy Hung | 2A202604110 | Người làm bài | đã nộp|
 
-Nhóm 1 người chỉ cần điền dòng 1. Xoá các dòng không dùng.
+## NguyenDuyHung-2A202604110
 
-# Cá nhân
-
-Mỗi thành viên có một mục, đặt tên theo mẫu `## HoVaTen-MSSV` (không dấu).
-
-## NguyenVanA-2201234
-
-- Checkpoint đã làm: [CP1 / CP2 / CP3 / CP4]
-- Đã làm gì: [viết 2–3 câu]
-- Đóng góp: [số]%
-
-## HoVaTen-MSSV
-
-- Checkpoint đã làm: [điền]
-- Đã làm gì: [viết 2–3 câu]
-- Đóng góp: [số]%
+- Phạm vi: CP1–CP4.
+- Chuẩn bị repo và kết nối notebook VS Code với Colab T4. Thực hiện các lần chạy ban đầu, sử dụng OpenAI Codex để hỗ trợ chạy lại checkpoint, sao lưu và đối chiếu kết quả.
+- Đóng góp: 100% trong bài cá nhân.
